@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+
+# Local caches/downloads used by this project
+/.fastembed_cache/
+
+# Environment files (if you add secrets later)
+.env
+.env.*
+
+# Editor/OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
