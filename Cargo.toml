@@ -1,0 +1,13 @@
+[package]
+name = "knowledge-tree"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fastembed = "3"
+anyhow = "1"
+ort-sys = "=2.0.0-rc.4"
+native-tls = { version = "0.2", features = ["vendored"] }
+
+[patch.crates-io]
+hf-hub = { path = "vendor/hf-hub" }
